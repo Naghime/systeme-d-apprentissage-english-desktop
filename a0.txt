@@ -1,0 +1,190 @@
+@@ A0|The Alphabet and Sounds|الحروف والأصوات
+G: عندك 26 حرف. كل حرف عندو سمية (A سميتو "إي") وعندو صوت وسط الكلمة (A فـ cat كتنطق بحال "أ").
+G: الحروف المتحركة هي: A E I O U. هي اللي كتبدل الصوت بزاف.
+G: رد البال: P ماشي B (فـ P كيخرج الهوا)، و V ماشي F.
+G: من دابا، سمع كل كلمة وعاودها بصوت عالي 3 مرات.
+V: apple|تفاحة|أَپْل
+V: book|كتاب|بُوك
+V: cat|قط|كَاتْ
+V: dog|كلب|دُوݣ
+V: egg|بيضة|إِݣْ
+V: fish|حوتة|فِيشْ
+V: girl|بنت|ݣِيرْلْ
+V: house|دار|هَاوْسْ
+V: pen|ستيلو|پِنْ
+V: van|كاميونيت|ڤَانْ
+V: water|الما|وُوتَرْ
+V: sun|الشمس|صَنْ
+E: A is for apple.|A ديال تفاحة.
+E: B is for book.|B ديال كتاب.
+E: This is a cat.|هادا قط.
+E: This is a pen.|هادا ستيلو.
+D: Teacher|What letter is this?|شنو هاد الحرف؟
+D: Sami|It is B.|هو B.
+D: Teacher|Good. Say a word with B.|مزيان. ݣول كلمة فيها B.
+D: Sami|Book!|كتاب!
+Q: شنو هي الحروف المتحركة؟|A E I O U|B C D F G|P Q R S T
+Q: اختار الكلمة اللي كتبدا بـ P|pen|ben|fen
+Q: "حوتة" بالإنجليزية هي|fish|dish|wish
+Q: شحال من حرف فالإنجليزية؟|26|28|24
+W: كتب 6 كلمات من هاد الدرس، كل وحدة فسطر.|apple, book, cat, dog, egg, fish
+
+@@ A0|Greetings|السلام والتحية
+G: Hello و Hi بجوج "سلام". Hi خفيفة بين الصحاب.
+G: على حساب الوقت: Good morning فالصباح، Good afternoon فالعشية، Good evening فالليل ملي كتلاقى شي واحد، Good night ملي غادي تنعس.
+G: How are you? معناها "كيداير؟". الجواب: I'm fine, thank you.
+V: hello|سلام|هِلُو
+V: goodbye|بسلامة|ݣُودْبَايْ
+V: good morning|صباح الخير|ݣُودْ مُورْنِينْݣ
+V: good evening|مسا الخير|ݣُودْ إِيڤْنِينْݣ
+V: good night|تصبح على خير|ݣُودْ نَايْتْ
+V: please|عافاك|پْلِيزْ
+V: thank you|شكرا|تَانْكْ يُو
+V: sorry|سمح ليا|صُورِي
+V: yes|آه|يِسْ
+V: no|لا|نُو
+V: fine|بيخير|فَايْنْ
+V: see you soon|نتلاقاو قريب|سِي يُو سُونْ
+E: Hello, how are you?|سلام، كيداير؟
+E: I'm fine, thank you.|أنا بيخير، شكرا.
+E: Nice to meet you.|متشرفين.
+E: See you tomorrow.|نتلاقاو غدا.
+D: Adam|Hi! How are you?|سلام! كيدايرة؟
+D: Lina|I'm fine, thanks. And you?|بيخير، شكرا. ونتا؟
+D: Adam|Very good. Nice to meet you.|مزيان بزاف. متشرفين.
+D: Lina|Nice to meet you too.|حتى أنا متشرفة.
+D: Adam|Goodbye!|بسلامة!
+Q: فالصباح كتقول|Good morning|Good night|Goodbye
+Q: How are you? الجواب هو|I'm fine, thank you.|My name is Ali.|Yes, please.
+Q: ملي غادي تنعس كتقول|Good night|Good evening|Hello
+Q: "عافاك" هي|please|sorry|thanks
+W: كتب حوار صغير: سلم على صاحبك وسول على حالو.|Hi Omar! How are you? I'm fine, thank you. Goodbye!
+
+@@ A0|Numbers 0-100|الأرقام
+G: من 13 حتى 19 كتسالي بـ teen: thirteen, fourteen...
+G: العشرات كتسالي بـ ty: thirty, forty... رد البال للفرق فالنطق: thirteen (الضغط فاللخر) و thirty (الضغط فاللول).
+G: 25 = twenty-five. و How old are you? معناها "شحال فعمرك؟".
+V: one|واحد|وَانْ
+V: two|جوج|تُو
+V: three|تلاتة|تْرِي
+V: four|ربعة|فُورْ
+V: five|خمسة|فَايْڤْ
+V: six|ستة|سِيكْسْ
+V: seven|سبعة|سِڤْنْ
+V: eight|تمنية|إِيتْ
+V: nine|تسعود|نَايْنْ
+V: ten|عشرة|تِنْ
+V: eleven|حضاش|إِلِڤْنْ
+V: twelve|طناش|تْوِلْڤْ
+V: twenty|عشرين|تْوِنْتِي
+V: thirty|تلاتين|تِيرْتِي
+V: hundred|مية|هَانْدْرِدْ
+E: I am twenty-four years old.|عندي 24 عام.
+E: How old are you?|شحال فعمرك؟
+E: My phone number is zero six.|نمرة ديالي كتبدا بـ 06.
+E: It costs fifteen dirhams.|كيسوى 15 درهم.
+D: Sara|How old are you?|شحال فعمرك؟
+D: Karim|I am twenty-four. And you?|عندي 24. ونتي؟
+D: Sara|I am twenty-two.|عندي 22.
+D: Karim|What is your phone number?|شنو نمرتك؟
+D: Sara|It is zero six, twelve, thirty.|هي 06 12 30.
+Q: 15 كتكتب|fifteen|fifty|fiveteen
+Q: 40 كتكتب|forty|fourteen|fourty
+Q: How old are you? كتسول على|العمر|الصحة|السكنى
+Q: seven + five =|twelve|eleven|thirteen
+W: كتب عمرك ونمرة التيليفون (بالكلمات).|I am twenty-four years old. My number is zero six...
+
+@@ A0|Colors and Objects|الألوان والحوايج
+G: a قبل الكلمة اللي كتبدا بحرف ساكن: a book. و an قبل المتحرك: an apple.
+G: اللون كيجي قبل الحاجة: a red car (ماشي a car red).
+G: What is this? = "شنو هادا؟". الجواب: It is a...
+V: red|حمر|رِدْ
+V: blue|زرق|بْلُو
+V: green|خضر|ݣْرِينْ
+V: yellow|صفر|يِلُو
+V: black|كحل|بْلَاكْ
+V: white|بيض|وَايْتْ
+V: chair|كرسي|تْشِيرْ
+V: table|طابلة|تِيبْلْ
+V: door|باب|دُورْ
+V: window|شرجم|وِينْدُو
+V: phone|تيليفون|فُونْ
+V: bag|صاك|بَاݣْ
+V: key|ساروت|كِي
+V: car|طوموبيل|كَارْ
+E: It is a red car.|هي طوموبيل حمرا.
+E: This is an orange bag.|هادا صاك ليموني.
+E: The door is white.|الباب بيض.
+E: What color is your phone?|شنو لون التيليفون ديالك؟
+D: Nora|What is this?|شنو هادا؟
+D: Yassine|It is a key.|هو ساروت.
+D: Nora|Is it your key?|واش هو الساروت ديالك؟
+D: Yassine|Yes, and this is my black bag.|آه، وهادا الصاك الكحل ديالي.
+Q: اختار الصحيح|an apple|a apple|apple an
+Q: "طوموبيل زرقا"|a blue car|a car blue|blue a car
+Q: اختار الصحيح|a book|an book|an chair
+Q: What is this? معناها|شنو هادا؟|فين هادا؟|شكون هادا؟
+W: وصف 3 حوايج حداك مع اللون.|This is a black phone. It is a white door. This is a blue pen.
+
+@@ A0|Days, Months and Time|الأيام والشهور والوقت
+G: الأيام والشهور ديما كيبداو بحرف كبير: Monday, March.
+G: on مع الأيام (on Friday)، in مع الشهور (in May)، at مع الساعة (at eight).
+G: What time is it? = "شحال فالساعة؟". It's three o'clock = التلاتة. half past three = التلاتة ونص.
+V: Monday|التنين|مَانْدِي
+V: Tuesday|التلات|تْيُوزْدِي
+V: Wednesday|الأربع|وِنْزْدِي
+V: Thursday|الخميس|تِيرْزْدِي
+V: Friday|الجمعة|فْرَايْدِي
+V: Saturday|السبت|سَاتَرْدِي
+V: Sunday|الحد|صَنْدِي
+V: today|اليوم|تُودِي
+V: tomorrow|غدا|تُومُورُو
+V: yesterday|البارح|يِسْتَرْدِي
+V: week|سيمانة|وِيكْ
+V: month|شهر|مَانْتْ
+V: year|عام|يِيرْ
+V: o'clock|(الساعة) بالضبط|أُوكْلُوكْ
+E: Today is Monday.|اليوم التنين.
+E: What time is it?|شحال فالساعة؟
+E: It is half past nine.|التسعود ونص.
+E: My birthday is in July.|عيد ميلادي فيوليوز.
+D: Hind|What day is it today?|شنو هو النهار اليوم؟
+D: Reda|It is Thursday.|الخميس.
+D: Hind|What time is the class?|فوقاش الحصة؟
+D: Reda|At six o'clock.|مع الستة.
+Q: ___ Friday|on|in|at
+Q: ___ seven o'clock|at|on|in
+Q: ___ August|in|on|at
+Q: نهار من بعد Tuesday هو|Wednesday|Thursday|Monday
+W: كتب فوقاش كتقرا الإنجليزية.|I study English every day at nine o'clock.
+
+@@ A0|I am, You are|أنا، نتا (To Be)
+G: الفعل to be: I am / You are / He is / She is / It is / We are / They are.
+G: الاختصار: I'm, you're, he's, she's, it's, we're, they're.
+G: فالدارجة كنقولو "أنا طالب" بلا فعل، ولكن فالإنجليزية ضروري: I am a student.
+V: I|أنا|آيْ
+V: you|نتا / نتي|يُو
+V: he|هو|هِي
+V: she|هي|شِي
+V: we|حنا|وِي
+V: they|هوما|دِي
+V: student|طالب|سْتْيُودَنْتْ
+V: teacher|أستاذ|تِيتْشَرْ
+V: friend|صاحب|فْرِنْدْ
+V: happy|فرحان|هَاپِي
+V: tired|عيان|تَايَرْدْ
+V: Moroccan|مغربي|مُورُوكَنْ
+E: I am Moroccan.|أنا مغربي.
+E: She is a teacher.|هي أستاذة.
+E: We are friends.|حنا صحاب.
+E: He is tired today.|هو عيان اليوم.
+D: Tom|Are you a student?|واش نتي طالبة؟
+D: Salma|Yes, I am. Are you a teacher?|آه. واش نتا أستاذ؟
+D: Tom|No, I'm not. I'm a doctor.|لا. أنا طبيب.
+D: Salma|Are you from England?|واش نتا من إنجلترا؟
+D: Tom|Yes, I am.|آه.
+Q: I ___ happy.|am|is|are
+Q: She ___ my friend.|is|are|am
+Q: They ___ tired.|are|is|am
+Q: ___ you Moroccan?|Are|Is|Am
+W: كتب 4 جمل على راسك وصاحبك.|I am Moroccan. I am a student. He is my friend. We are happy.

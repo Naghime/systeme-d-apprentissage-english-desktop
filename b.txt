@@ -1,0 +1,348 @@
+@@ B1|Present Perfect Continuous|شحال هادي وأنا...
+G: have/has been + ing: حاجة بدات فالماضي ومازالة: I have been learning English for six months.
+G: for + المدة (for two years). since + البداية (since 2023).
+G: قارن: I've read 3 books (النتيجة) / I've been reading all day (المدة).
+V: since|من|
+V: for|لمدة|
+V: recently|هاد الأيام|
+V: lately|مؤخرا|
+V: exhausted|مهلوك|
+V: progress|تقدم|
+V: habit|عادة|
+V: give up|استسلم|
+V: keep on|استمر|
+V: achieve|حقق|
+E: I have been waiting for an hour.|ساعة وأنا كنتسنى.
+E: How long have you been living here?|شحال هادي وأنت ساكن هنا؟
+E: She has been working since eight o'clock.|خدامة من التمنية.
+E: Don't give up; you're making progress.|ماتستسلمش؛ راك كتقدم.
+R: Othmane has been running every morning since January. At first he could hardly run for five minutes. Lately he has been training with a club, and he has already completed two races. He says the secret is not talent but habit: small efforts that you keep on repeating.
+Q: من فوقاش كيجري؟|since January|for January|in two years
+Q: I've known her ___ ten years.|for|since|from
+Q: You look tired. Have you ___?|been working|work|worked since
+Q: السر حسب Othmane|habit|talent|money
+W: كتب على حاجة كديرها من مدة (80 كلمة).|I have been studying English for three months. I have been watching short videos every evening...
+
+@@ B1|Conditionals: Zero, First, Second|إلا / كون
+G: Zero (حقيقة): If you heat ice, it melts.
+G: First (ممكن): If I find a job, I will move.
+G: Second (خيال): If I had money, I would travel. (If I were you... = كون كنت بلاصتك).
+G: unless = إلا إذا ما.
+V: if|إلا|
+V: unless|إلا إذا ما|
+V: would|كون... غادي|
+V: opportunity|فرصة|
+V: risk|مخاطرة|
+V: invest|استثمر|
+V: afford|قدر على المصاريف|
+V: borrow|تسلف|
+V: lend|سلف|
+V: debt|كريدي|
+E: If it rains, we will stay home.|إلا طاحت الشتا، غادي نبقاو فالدار.
+E: If I were you, I would accept the offer.|كون كنت بلاصتك، نقبل العرض.
+E: You won't improve unless you practise.|ماغاديش تحسن إلا ماتمرنتيش.
+E: What would you do if you won a million?|شنو غادي دير كون ربحتي مليون؟
+D: Yasmine|Would you open your own business?|واش تحل مشروع ديالك؟
+D: Tarik|If I had the money, I'd open a café.|كون كانو عندي الفلوس، نحل قهوة.
+D: Yasmine|Why don't you borrow from the bank?|علاش ماتسلفش من البنكة؟
+D: Tarik|I can't afford the risk right now.|ماقادرش على المخاطرة دابا.
+D: Yasmine|If you start small, you'll learn a lot.|إلا بديتي صغير، غادي تعلم بزاف.
+Q: If I ___ rich, I would help people.|were|am|will be
+Q: If she calls, I ___ you.|will tell|would tell|told
+Q: Can you ___ me 100 dirhams?|lend|borrow|afford
+Q: ___ you hurry, you'll miss the train.|Unless|If|When
+W: شنو دير كون ربحتي مبلغ كبير؟|If I won a lot of money, I would buy a house for my parents and I would...
+
+@@ B1|The Passive Voice|المبني للمجهول
+G: be + past participle: Tea is drunk all day. كنستعملوه ملي الفعل أهم من الفاعل.
+G: الأزمنة: is made / was made / has been made / will be made / must be made.
+G: by للفاعل: written by a Moroccan author.
+V: produce|أنتج|
+V: build|بنى|
+V: discover|اكتشف|
+V: invent|اخترع|
+V: export|صدر|
+V: factory|معمل|
+V: research|بحث|
+V: government|الحكومة|
+V: environment|البيئة|
+V: pollution|التلوث|
+E: Argan oil is produced in the south of Morocco.|زيت أركان كيتنتج فجنوب المغرب.
+E: This mosque was built centuries ago.|هاد الجامع تبنى قرون هادي.
+E: The results will be announced tomorrow.|النتائج غادي تعلن غدا.
+E: Plastic bags have been banned.|الميكا تمنعات.
+R: Morocco's largest solar power complex is located near Ouarzazate. It was built in several stages, and it is often mentioned as an example of clean energy. Electricity is produced by thousands of mirrors and panels. Some of the energy can be stored, so it is still available after sunset.
+Q: فين المجمع؟|near Ouarzazate|near Tanger|near Fez
+Q: The bridge ___ in 1990.|was built|built|has build
+Q: English ___ all over the world.|is spoken|speaks|is speaking
+Q: The work must ___ today.|be finished|finish|finished be
+W: وصف كيفاش كيتصاوب شي منتوج مغربي.|Mint tea is prepared with green tea, fresh mint and sugar. Boiling water is added...
+
+@@ B1|Reported Speech|قال ليا...
+G: ملي كتنقل الهضرة، الزمن كيرجع خطوة اللور: "I am busy" → He said he was busy.
+G: will → would، can → could، past → past perfect.
+G: say (something) / tell (someone). سؤال: He asked if I was ready.
+V: say|قال|
+V: tell|قال لشي واحد|
+V: ask|سول / طلب|
+V: explain|شرح|
+V: suggest|اقترح|
+V: complain|اشتكى|
+V: admit|اعترف|
+V: deny|نكر|
+V: warn|حذر|
+V: advise|نصح|
+E: She said she was tired.|قالت بلي كانت عيانة.
+E: He told me he would help.|قال ليا غادي يعاون.
+E: They asked where I lived.|سولوني فين ساكن.
+E: My boss suggested taking a break.|المسؤول اقترح ناخدو استراحة.
+D: Nabil|Did you talk to the landlord?|هضرتي مع مول الدار؟
+D: Kenza|Yes. He said he couldn't reduce the rent.|آه. قال ما يقدرش ينقص الكرا.
+D: Nabil|Did you tell him about the water problem?|قلتي ليه على مشكل الما؟
+D: Kenza|I did. He promised he would send someone.|قلت ليه. وعد يصيفط شي واحد.
+D: Nabil|He told us that last month!|قالها لينا الشهر اللي فات!
+Q: "I can swim." → He said he ___ swim.|could|can to|will
+Q: She ___ me the news.|told|said|spoke
+Q: He asked me where ___.|I worked|did I work|do I work
+Q: He denied ___ the money.|taking|to take|take
+W: نقل محادثة دازت ليك اليوم.|My friend told me that he was looking for a job. He asked if I could help him.
+
+@@ B1|Relative Clauses|اللي
+G: who للناس، which للحوايج، where للبلاصة، whose للملكية. that كتعوض who/which.
+G: Defining: The man who called is my uncle. Non-defining (بالفاصلة): Fez, which is very old, attracts tourists.
+V: neighbour|جار|
+V: colleague|زميل فالخدمة|
+V: customer|كليان|
+V: generous|كريم|
+V: reliable|يتعول عليه|
+V: stubborn|راسو قاصح|
+V: shy|حشومي|
+V: ambitious|طموح|
+V: honest|نية / صادق|
+V: patient|صبار|
+E: I have a friend who speaks five languages.|عندي صاحب اللي كيهضر خمس لغات.
+E: This is the café where we met.|هادي القهوة فين تلاقينا.
+E: The film that I saw was boring.|الفيلم اللي شفت كان ممل.
+E: She's the woman whose son is a pilot.|هي المرا اللي ولدها پيلوط.
+R: A good colleague is someone who listens and who keeps promises. My colleague Imane, whose desk is next to mine, is the most reliable person I know. She is patient with customers who complain, and she is honest when something goes wrong. The only problem is that she can be stubborn.
+Q: شنو العيب ديال Imane؟|stubborn|shy|late
+Q: The boy ___ bike was stolen is crying.|whose|who|which
+Q: The city ___ I was born is small.|where|which|who
+Q: A vet is a person ___ treats animals.|who|which|where
+W: وصف شخص كتقدرو.|My mother is someone who never gives up. She is a woman whose...
+
+@@ B1|Gerunds and Infinitives|ing ولا to
+G: من بعد enjoy, avoid, finish, mind, suggest → ing.
+G: من بعد want, decide, hope, need, plan, agree → to.
+G: من بعد حروف الجر ديما ing: good at cooking, interested in learning.
+G: stop smoking (حبس التكمية) ≠ stop to smoke (وقف باش يكمي).
+V: avoid|تجنب|
+V: manage|قدر / سير|
+V: agree|وافق|
+V: refuse|رفض|
+V: interested in|مهتم بـ|
+V: good at|كيبرع فـ|
+V: afraid of|خايف من|
+V: look forward to|كيتسنى بشوق|
+V: skill|مهارة|
+V: confidence|الثقة فالنفس|
+E: I enjoy learning new words.|كيعجبني نتعلم كلمات جديدة.
+E: He decided to change his job.|قرر يبدل الخدمة.
+E: Are you interested in working with us?|واش مهتم تخدم معانا؟
+E: She is afraid of making mistakes.|كتخاف تغلط.
+D: Coach|What are you afraid of?|من شنو خايف؟
+D: Adil|Speaking in front of people.|نهضر قدام الناس.
+D: Coach|Try to practise with a friend first.|جرب تمرن مع صاحبك فاللول.
+D: Adil|I don't mind practising, but I avoid looking at people.|ماعنديش مشكل نتمرن، ولكن كنتجنب نشوف فالناس.
+D: Coach|Confidence comes from doing it again and again.|الثقة كتجي من التكرار.
+Q: I want ___ English.|to learn|learning|learn
+Q: She finished ___ at six.|working|to work|work
+Q: He is good at ___.|drawing|draw|to draw
+Q: I stopped ___ sugar; now I drink tea without it.|using|to use|use
+W: على شنو كتحب/كتكره/كتخاف؟|I enjoy cooking. I can't stand waiting. I hope to...
+
+@@ B1|Job Interview|المقابلة ديال الخدمة
+G: جاوب بالطريقة STAR: Situation, Task, Action, Result.
+G: استعمل أفعال قوية: managed, improved, organised, solved.
+G: Tell me about yourself: الحاضر، الماضي، المستقبل فدقيقة.
+V: strength|نقطة قوة|
+V: weakness|نقطة ضعف|
+V: responsibility|مسؤولية|
+V: teamwork|الخدمة فجماعة|
+V: deadline|آخر أجل|
+V: hire|خدم شي واحد|
+V: resign|قدم الاستقالة|
+V: promotion|ترقية|
+V: apply for|دفع على|
+V: solve|حل مشكل|
+E: I'm applying for the position of receptionist.|كندفع على بوست ديال الاستقبال.
+E: One of my strengths is staying calm.|من نقط القوة ديالي كنبقى هادي.
+E: I was responsible for a team of four.|كنت مسؤول على فريق من ربعة.
+E: Where do you see yourself in five years?|فين كتشوف راسك من بعد خمس سنين؟
+D: Manager|Tell me about yourself.|عرفني براسك.
+D: Rania|I work in sales, and I've been improving my English for a year.|خدامة فالبيع، وعام وأنا كنحسن الإنجليزية.
+D: Manager|What is your weakness?|شنو نقطة الضعف ديالك؟
+D: Rania|I used to avoid asking for help, but I'm working on it.|كنت كنتجنب نطلب المعاونة، ولكن خدامة على هادشي.
+D: Manager|Why should we hire you?|علاش نخدموك؟
+D: Rania|Because I learn fast and I enjoy solving problems.|حيت كنتعلم بالزربة وكيعجبني نحل المشاكل.
+Q: I am applying ___ this job.|for|to|on
+Q: "ترقية"|promotion|salary|hire
+Q: I was responsible for ___ orders.|managing|manage|to manage
+Q: STAR كتسالي بـ|Result|Reason|Report
+W: جاوب على Tell me about yourself (100 كلمة).|I am 24 years old and I live in... Currently I... In the past I... In the future I would like to...
+
+@@ B2|Past Perfect and Narratives|الحكاية المتقنة
+G: had + participle: حاجة وقعات قبل حاجة خرى فالماضي: The train had left when we arrived.
+G: فالحكاية: Past Simple للأحداث، Continuous للخلفية، Perfect للي وقع قبل.
+V: by the time|ملي|
+V: eventually|فالتالي|
+V: meanwhile|فهاد الوقت|
+V: realise|فاق بـ|
+V: regret|ندم|
+V: overwhelmed|غارق / مضغوط|
+V: relieved|تهنا|
+V: unexpected|ماكانش متوقع|
+V: turn out|طلع فالأخير|
+V: end up|سالا بيه الحال|
+E: By the time I arrived, the meeting had finished.|ملي وصلت، الاجتماع كان سالا.
+E: I realised I had forgotten my passport.|فقت بلي نسيت الپاسپور.
+E: It turned out to be a misunderstanding.|طلع غير سوء تفاهم.
+E: We ended up staying the night.|سالا بينا الحال بايتين.
+R: Hicham had been preparing for the interview for weeks. However, when he reached the building, he realised that he had written down the wrong date: the interview had taken place the day before. Feeling embarrassed but determined, he asked to see the manager and explained what had happened. She was so impressed by his honesty that she gave him ten minutes. Two weeks later, he got the job.
+Q: شنو كان الغلط؟|the date|the address|the CV
+Q: علاش المديرة عطاتو فرصة؟|his honesty|his age|his salary
+Q: She was hungry because she ___.|hadn't eaten|didn't ate|hasn't eaten
+Q: We ended up ___ a taxi.|taking|to take|take
+W: كتب حكاية فيها مفاجأة (150 كلمة).|I had never travelled alone before. When I got to the station...
+
+@@ B2|Advanced Conditionals and Wishes|لو كان...
+G: Third: If I had studied, I would have passed. (ماقريتش، ماجبتهاش).
+G: wish + past للحاضر: I wish I spoke better. wish + past perfect للندم.
+G: Mixed: If I had learned earlier, I would be fluent now.
+V: wish|تمنى|
+V: miss|فوت / توحش|
+V: blame|لام|
+V: apologise|اعتذر|
+V: consequence|نتيجة|
+V: decision|قرار|
+V: otherwise|وإلا|
+V: provided that|بشرط|
+V: hindsight|ملي كتشوف اللور|
+V: worthwhile|كيستاهل|
+E: If I had known, I would have called you.|لو كنت عارف، كنت عيطت ليك.
+E: I wish I had started earlier.|ياريت بديت من قبل.
+E: You should have told me.|كان خاصك تقولها ليا.
+E: I'll help, provided that you try first.|غادي نعاونك بشرط تجرب فاللول.
+D: Sofia|Do you regret leaving university?|ندمتي حيت خرجتي من الجامعة؟
+D: Hatim|Sometimes. If I had stayed, I'd have a degree now.|مرات. لو بقيت، كون عندي ديپلوم دابا.
+D: Sofia|But you wouldn't have learned your trade.|ولكن ماكنتيش غادي تعلم الحرفة.
+D: Hatim|True. Still, I wish I had finished.|صح. ولكن ياريت ساليت.
+D: Sofia|It's not too late to go back.|مازال ماتعطلش الحال.
+Q: If she had left earlier, she ___ the bus.|wouldn't have missed|won't miss|didn't miss
+Q: I wish I ___ more free time.|had|have|will have
+Q: You should have ___.|apologised|apologise|to apologise
+Q: If I had slept well, I ___ tired now.|wouldn't be|won't be|am not
+W: شنو كنتي غادي تبدل فالماضي؟|If I had started English at school, I would have...
+
+@@ B2|Phrasal Verbs and Idioms|التعابير ديال بصح
+G: Phrasal verb = فعل + حرف كيعطي معنى جديد. حفظو بجملة.
+G: separable: turn it off. inseparable: look after him.
+G: الـ idioms فهمهم قبل ماتستعملهم.
+V: put off|أجل|
+V: look after|تهلا فـ|
+V: run out of|تسالى ليه|
+V: figure out|فهم / لقى الحل|
+V: get along with|تفاهم مع|
+V: bring up|ربى / فتح موضوع|
+V: call off|لغى|
+V: a piece of cake|ساهلة ماهلة|
+V: break the ice|كسر الحاجز|
+V: once in a blue moon|مرة فالمية|
+E: Don't put off until tomorrow what you can do today.|ماتأجلش لغدا ما تقدر دير اليوم.
+E: We've run out of bread.|تسالى لينا الخبز.
+E: I can't figure out this exercise.|ماقادرش نفهم هاد التمرين.
+E: The exam was a piece of cake.|الامتحان كان ساهل ماهل.
+D: Lamia|Are you still coming on Saturday?|مازال جاي السبت؟
+D: Mark|I'm afraid the match was called off.|للأسف الماتش تلغى.
+D: Lamia|Come anyway. My cousins are easy to get along with.|أجي واخا هكاك. ولاد خالتي ساهلين فالمعاملة.
+D: Mark|I'm a bit shy. How do I break the ice?|أنا شوية حشومي. كيفاش نكسر الحاجز؟
+D: Lamia|Bring up football. It always works.|فتح موضوع الكرة. ديما كتنجح.
+Q: "لغى" =|call off|put on|look after
+Q: الصحيح|Turn it off.|Turn off it.|It turn off.
+Q: We've run ___ time.|out of|off|away
+Q: once in a blue moon =|rarely|often|at night
+W: استعمل 6 phrasal verbs فنص قصير.|I usually look after my little brother. Yesterday we ran out of milk...
+
+@@ B2|Opinions and Debate|عطي رأيك وناقش
+G: الرأي: In my view, / As far as I'm concerned.
+G: الموافقة والاختلاف بأدب: That's a fair point, but... / I see what you mean, however...
+G: الروابط: moreover, whereas, nevertheless, therefore, despite + ing/اسم.
+V: argue|ناقش / دافع على رأي|
+V: claim|زعم|
+V: evidence|دليل|
+V: advantage|إيجابية|
+V: drawback|سلبية|
+V: moreover|وزيد على هادشي|
+V: whereas|فحين|
+V: nevertheless|ومع ذلك|
+V: therefore|إذن / وبالتالي|
+V: despite|رغم|
+E: In my view, the benefits outweigh the drawbacks.|فرأيي، الإيجابيات كتر من السلبيات.
+E: That's a fair point, but I'm not convinced.|عندك الحق فهاد النقطة، ولكن ماقتنعتش.
+E: Despite the cost, it is worth it.|رغم التمن، كيستاهل.
+E: Some people enjoy remote work, whereas others feel isolated.|شي ناس كيعجبهم الخدمة من الدار، فحين خرين كيحسو بالعزلة.
+R: Working from home has become common in many professions. Supporters argue that it saves time and money and allows people to organise their day. Critics, however, claim that it blurs the line between work and private life. In my view, neither side is completely right. A mixed system is probably the best solution, provided that employers trust their staff and employees are able to switch off.
+Q: شنو الحل حسب الكاتب؟|a mixed system|only home|only office
+Q: Despite ___ tired, he continued.|being|he was|to be
+Q: "دليل" =|evidence|claim|drawback
+Q: He likes tea, ___ I prefer coffee.|whereas|despite|therefore
+W: واش التيليفون نافع للقراية؟ (مقال 150 كلمة).|Nowadays, smartphones are everywhere. On the one hand,... On the other hand,... In conclusion,...
+
+@@ B2|Formal Writing|الكتابة الرسمية
+G: بلا اختصارات (I am ماشي I'm)، بلا slang.
+G: ابدا: I am writing to... اطلب: I would be grateful if you could... ختم: Yours faithfully / sincerely.
+G: Yours faithfully مع Dear Sir or Madam، و Yours sincerely مع السمية.
+V: enquire|استفسر|
+V: request|طلب رسمي|
+V: complaint|شكاية|
+V: refund|رجوع الفلوس|
+V: inconvenience|إزعاج|
+V: furthermore|علاوة على ذلك|
+V: regarding|بخصوص|
+V: at your earliest convenience|فأقرب وقت|
+V: enclose|رفق (ورقة)|
+V: assure|أكد وطمأن|
+E: I am writing to complain about my order.|كنكتب ليكم باش نشتكي على الطلبية.
+E: I would be grateful if you could refund the amount.|نكون شاكر إلا رجعتو ليا المبلغ.
+E: We apologise for any inconvenience.|كنعتذرو على أي إزعاج.
+E: I look forward to hearing from you.|فانتظار جوابكم.
+R: Dear Sir or Madam, I am writing regarding the laptop I ordered on 3 March. When it arrived, the screen was damaged. Furthermore, the charger was missing. I would be grateful if you could send a replacement or refund the full amount at your earliest convenience. I enclose a copy of the invoice. Yours faithfully, A. Benali
+Q: شنو كان خاص؟|the charger|the mouse|the bag
+Q: مع Dear Sir or Madam كنختمو بـ|Yours faithfully|Cheers|Love
+Q: I would be grateful if you ___ reply.|could|can to|will to
+Q: الأكثر رسمية|I am writing to enquire about|I wanna ask about|Hey, what about
+W: كتب رسالة شكاية على خدمة خايبة.|Dear Sir or Madam, I am writing to complain about...
+
+@@ B2|Final Project|المشروع النهائي
+G: وصلتي للخر! دابا: تفرج ففيلم بلا ترجمة بالدارجة، قرا مقالات، وهضر 10 دقايق بلا وقوف.
+G: سجل راسك وقارن مع أول تسجيل.
+V: fluent|طليق فاللغة|
+V: accurate|دقيق|
+V: accent|اللكنة|
+V: context|السياق|
+V: paraphrase|عاود بكلمات خرى|
+V: summarise|لخص|
+V: assume|افترض|
+V: emphasise|أكد على|
+V: challenge|تحدي|
+V: milestone|محطة مهمة|
+E: If you don't know a word, paraphrase it.|إلا ماعرفتيش كلمة، شرحها بكلمات خرى.
+E: You can often guess the meaning from context.|بزاف المرات تقدر تخمن المعنى من السياق.
+E: Being fluent doesn't mean never making mistakes.|الطلاقة ماشي هي ماتغلطش.
+E: This is a milestone, not the end.|هادي محطة، ماشي النهاية.
+R: Learning a language is a long journey rather than a single exam. The learners who succeed are not necessarily the most gifted; they are those who have built a routine and are not afraid of sounding imperfect. Looking back, you may be surprised by how much you have achieved. The next step is to use English for something you genuinely care about.
+Q: شكون كينجح حسب النص؟|those with a routine|the most gifted|the youngest
+Q: rather than =|ماشي... ولكن / فبلاصة|حتى|حيت
+Q: Looking back, ___.|I have learned a lot|a lot learned|learning a lot
+Q: "لخص" =|summarise|paraphrase|assume
+W: قدم الرحلة ديالك فالإنجليزية (200 كلمة) وسجلها بصوتك.|When I started, I only knew the alphabet...

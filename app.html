@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English بالدارجة</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#1d2433;--mut:#65708a;--ac:#1f6f5c;--ac2:#e3f2ed;--bad:#c0392b;--ok:#1e8e4e;--line:#e3e7ef}
+body.dark{--bg:#12161f;--card:#1b2130;--fg:#e8ebf2;--mut:#99a3ba;--ac:#4cc3a3;--ac2:#1e3a35;--line:#2b3346}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 "Segoe UI",Tahoma,Arial,sans-serif;display:flex;min-height:100vh}
+nav{width:270px;background:var(--card);border-inline-end:1px solid var(--line);padding:14px;height:100vh;position:sticky;top:0;overflow:auto;flex:none}
+nav h1{font-size:19px;margin:4px 0 12px;color:var(--ac)}
+nav button{display:block;width:100%;text-align:start;background:none;border:0;color:var(--fg);padding:6px 10px;border-radius:8px;cursor:pointer;font:inherit;font-size:15px}
+nav button:hover,nav button.on{background:var(--ac2)}
+nav h3{margin:14px 6px 4px;font-size:13px;color:var(--mut)}
+main{flex:1;padding:26px;max-width:900px;margin:0 auto;min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+h2{margin:0 0 10px}
+.en{direction:ltr;unicode-bidi:isolate;display:inline-block;text-align:left}
+.mut{color:var(--mut);font-size:14px}
+button.b{background:var(--ac);color:var(--card);border:0;border-radius:9px;padding:8px 16px;cursor:pointer;font:inherit}
+button.s{background:var(--ac2);color:var(--fg);border:0;border-radius:8px;padding:3px 10px;cursor:pointer;font:inherit;font-size:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:20px;padding:5px 14px;cursor:pointer;font:inherit;font-size:15px}
+.tabs button.on{background:var(--ac);color:var(--card);border-color:var(--ac)}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--line);padding:7px 6px}
+input[type=text],textarea{width:100%;font:inherit;padding:9px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--fg);direction:ltr}
+textarea{min-height:150px}
+.opt{display:block;width:100%;margin:6px 0;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--fg);cursor:pointer;font:inherit;text-align:center}
+.opt.ok{background:var(--ok);color:#fff}.opt.no{background:var(--bad);color:#fff}
+.big{font-size:32px;text-align:center;margin:18px 0}
+.chip{display:inline-block;margin:4px;padding:5px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:var(--card);color:var(--fg);font:inherit}
+.ltr{direction:ltr;text-align:left}
+.bar{height:9px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+#timer{font-size:20px;font-weight:bold;text-align:center;direction:ltr}
+#top{display:none}
+@media(max-width:700px){body{display:block}
+#top{display:flex;position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line);padding:8px 12px;gap:12px;align-items:center;justify-content:space-between}
+#top button{background:none;border:0;color:var(--fg);font-size:24px}
+nav{position:fixed;top:0;bottom:0;right:0;height:auto;width:82%;z-index:3;transform:translateX(100%);transition:.2s}
+body.menu nav{transform:none;box-shadow:0 0 0 100vw #0008}
+nav button{padding:10px}
+main{padding:10px}.card{padding:13px}table{font-size:15px}td{padding:7px 3px}.tabs button{padding:6px 11px}}
+</style>
+</head>
+<body>
+<div id="top"><button id="mb" aria-label="menu">☰</button><b>English بالدارجة</b><span id="t2" dir="ltr">60:00</span></div>
+<nav>
+<h1>English بالدارجة</h1>
+<div id="timer">60:00</div>
+<div style="text-align:center;margin-bottom:10px"><button class="s" style="display:inline;width:auto" id="tbtn">▶ بدا الساعة</button></div>
+<button data-p="home">🏠 الرئيسية</button>
+<button data-p="review">🔁 المراجعة</button>
+<button data-p="settings">⚙️ الإعدادات</button>
+<div id="list"></div>
+</nav>
+<main id="m"></main>
+<script>
+const RAW = __DATA__;
+const L = RAW.split(/^@@ /m).filter(x=>x.trim()).map((blk,id)=>{
+  const lines=blk.trim().split('\n'), h=lines.shift().split('|');
+  const l={id,level:h[0],en:h[1],ar:h[2],G:[],V:[],E:[],D:[],Q:[],R:[],W:null};
+  for(const s of lines){const m=s.match(/^([GVEDQRW]): (.*)$/); if(!m)continue; const [,k,v]=m, p=v.split('|');
+    if(k==='G'||k==='R')l[k].push(v); else if(k==='W')l.W={ask:p[0],model:p.slice(1).join('|')}; else l[k].push(p);}
+  return l;});
+
+const KEY='eng-darija-v1';
+let S={done:{},score:{},srs:{},days:{},text:{},rate:0.85,dark:false,voice:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s), M=$('#m');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// wrap English runs inside Arabic text so punctuation stays in place
+const mix=s=>esc(s).replace(/(&[a-z]+;)|('?[A-Za-z][A-Za-z0-9'’ ,.?!\/+\-→…():]*[A-Za-z0-9.?!…)]|[A-Za-z])/g,(m,ent,run)=>ent?ent:'<bdi dir="ltr">'+run+'</bdi>');
+const en=s=>'<span class="en">'+esc(s)+'</span>';
+const day=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.toLowerCase().replace(/[’]/g,"'").replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim();
+
+const voices=()=>window.speechSynthesis?speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang)):[];
+function say(t){if(window.Android){Android.speak(t,S.rate);return}
+  if(!window.speechSynthesis){alert('هاد المتصفح مافيهش الصوت. استعمل Chrome ولا Edge.');return}
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=S.rate;
+  const v=voices().find(v=>v.name===S.voice);if(v)u.voice=v;speechSynthesis.speak(u)}
+const spk=t=>'<button class="s" data-say="'+esc(t)+'">🔊</button>';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
+
+// timer: 60 minutes split into the five daily blocks
+let left=3600,tick=null;
+$('#tbtn').onclick=()=>{if(tick){clearInterval(tick);tick=null;$('#tbtn').textContent='▶ كمل';return}
+  $('#tbtn').textContent='⏸ وقف';let end=Date.now()+left*1000;
+  tick=setInterval(()=>{left=Math.max(0,Math.round((end-Date.now())/1000));
+    $('#t2').textContent=$('#timer').textContent=String(left/60|0).padStart(2,'0')+':'+String(left%60).padStart(2,'0');
+    if(!left){clearInterval(tick);tick=null;left=3600;S.days[day()]=1;save();alert('مزيان! ساليتي الساعة ديال اليوم 👏');$('#tbtn').textContent='▶ بدا الساعة'}},500)};
+
+function streak(){let n=0,o=S.days[day()]?0:-1;while(S.days[day(o)]){n++;o--}return n}
+function nav(){let h='',lv='';for(const l of L){if(l.level!==lv){lv=l.level;h+='<h3>المستوى '+lv+'</h3>'}
+  h+='<button data-l="'+l.id+'">'+(S.done[l.id]?'✅ ':'')+(l.id+1)+'. '+en(l.en)+'</button>'}$('#list').innerHTML=h}
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.p||b.dataset.l!=null)document.body.classList.remove('menu');
+  if(b.dataset.p)({home,review,settings})[b.dataset.p]();else if(b.dataset.l!=null)lesson(+b.dataset.l,'vocab')});
+
+const due=()=>Object.keys(S.srs).filter(k=>S.srs[k].due<=day());
+function home(){atHome=true;const done=Object.keys(S.done).length,next=L.find(l=>!S.done[l.id])||L[L.length-1];
+  M.innerHTML=`<div class="card"><h2>مرحبا 👋</h2><p>أيام متتابعة: <b>${streak()}</b> 🔥 — الدروس اللي ساليتي: <b>${done} / ${L.length}</b> — كلمات للمراجعة اليوم: <b>${due().length}</b></p>
+  <div class="bar"><i style="width:${done/L.length*100}%"></i></div>
+  <p><button class="b" id="go">كمل: ${en(next.en)}</button></p></div>
+  <div class="card"><h2>البرنامج ديال الساعة</h2><table>
+  <tr><td>10 د</td><td>المراجعة ديال الكلمات القدام</td></tr><tr><td>15 د</td><td>كلمات جديدة + النطق</td></tr>
+  <tr><td>15 د</td><td>القاعدة + الأمثلة</td></tr><tr><td>10 د</td><td>الحوار / القراءة + الهضرة</td></tr>
+  <tr><td>10 د</td><td>التمارين + الكتابة</td></tr></table>
+  <p class="mut">كل درس خود فيه من 2 حتى 4 أيام. ماتدوزش للدرس الجاي حتى تجيب 80% فالاختبار. نهار فالسيمانة خليه غير للمراجعة.</p></div>
+  <div class="card"><h2>زيد من برا التطبيق</h2><p class="mut">السماع هو المفتاح: 15 دقيقة زيادة فالنهار ديال فيديوهات ولا پودكاست بالإنجليزية الساهلة (مثلا BBC Learning English) غادي تفرق معاك بزاف.</p></div>`;
+  $('#go').onclick=()=>lesson(next.id,'vocab')}
+
+function lesson(id,tab){atHome=false;const l=L[id];nav();
+  const tabs=[['vocab','📚 الكلمات'],['grammar','🧩 القاعدة'],['talk',l.R.length?'📖 القراءة':'💬 الحوار'],['practice','🎯 التمارين'],['test','📝 الاختبار'],['write','✍️ الكتابة والهضرة']];
+  M.innerHTML=`<p class="mut">${l.level} — الدرس ${id+1}</p><h2>${mix(l.ar)} — ${en(l.en)}</h2>
+  <div class="tabs">${tabs.map(t=>`<button data-t="${t[0]}" class="${t[0]===tab?'on':''}">${t[1]}</button>`).join('')}</div><div id="c"></div>`;
+  M.querySelector('.tabs').onclick=e=>{if(e.target.dataset.t)lesson(id,e.target.dataset.t)};
+  const C=$('#c');
+  if(tab==='vocab'){C.innerHTML=`<div class="card"><table>${l.V.map(v=>`<tr><td>${spk(v[0])}</td><td class="ltr"><b>${esc(v[0])}</b></td><td class="mut">${esc(v[2]||'')}</td><td>${mix(v[1])}</td></tr>`).join('')}</table>
+    <p><button class="b" id="add">➕ زيد هاد الكلمات للمراجعة</button></p><p class="mut">النطق بالحروف العربية غير تقريبي: تبع الصوت 🔊.</p></div>`;
+    $('#add').onclick=e=>{for(const v of l.V){const k=id+':'+v[0];if(!S.srs[k])S.srs[k]={box:0,due:day()}}save();e.target.textContent='✅ تزادو'}}
+  if(tab==='grammar'){C.innerHTML=`<div class="card">${l.G.map(g=>'<p>'+mix(g)+'</p>').join('')}</div><div class="card"><h2>أمثلة</h2><table>${l.E.map(x=>`<tr><td>${spk(x[0])}</td><td class="ltr">${esc(x[0])}</td><td>${mix(x[1])}</td></tr>`).join('')}</table></div>`}
+  if(tab==='talk'){if(l.R.length){const t=l.R.join(' ');C.innerHTML=`<div class="card">${spk(t)} <span class="mut">سمع، من بعد قرا بصوت عالي. جاوب على الأسئلة فالاختبار.</span><p class="ltr">${esc(t)}</p></div>`}
+    else{C.innerHTML=`<div class="card">${spk(l.D.map(d=>d[1]).join(' '))} سمع الحوار كامل <button class="s" id="hide">خبي / بين الترجمة</button><table>${l.D.map(d=>`<tr><td>${spk(d[1])}</td><td class="ltr"><b>${esc(d[0])}:</b> ${esc(d[1])}<div class="tr mut" dir="rtl">${mix(d[2])}</div></td></tr>`).join('')}</table></div>`;
+      $('#hide').onclick=()=>C.querySelectorAll('.tr').forEach(x=>x.hidden=!x.hidden)}}
+  if(tab==='practice')practice(C,l);
+  if(tab==='test')test(C,l);
+  if(tab==='write')writing(C,l);
+  window.scrollTo(0,0)}
+
+function practice(C,l){
+  C.innerHTML=`<div class="tabs"><button data-x="pick">اختار المعنى</button><button data-x="dict">سمع وكتب</button><button data-x="order">رتب الجملة</button></div><div class="card" id="x"></div>`;
+  const X=$('#x'), sents=l.E.map(e=>[e[0],e[1]]).concat(l.D.map(d=>[d[1],d[2]]));
+  const run={
+    pick(){const v=shuffle(l.V)[0],opts=shuffle([v,...shuffle(l.V.filter(x=>x[1]!==v[1])).slice(0,3)]);
+      X.innerHTML=`<div class="big">${en(v[0])} ${spk(v[0])}</div>${opts.map(o=>`<button class="opt" data-ok="${o===v?1:0}">${mix(o[1])}</button>`).join('')}`;
+      X.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{b.classList.add(b.dataset.ok==='1'?'ok':'no');if(b.dataset.ok==='1')setTimeout(()=>b.isConnected&&run.pick(),700)})},
+    dict(){const v=shuffle(l.V)[0];X.innerHTML=`<p>سمع وكتب الكلمة. المعنى: <b>${mix(v[1])}</b></p><p>${spk(v[0])}</p><input type="text" id="in" autocomplete="off" spellcheck="false"><p><button class="b" id="ck">صحح</button> <button class="s" id="nx">التالي</button></p><p id="r"></p>`;
+      say(v[0]);const ck=()=>$('#r').innerHTML=norm($('#in').value)===norm(v[0])?'✅ صحيح':'❌ الصحيح: '+en(v[0]);
+      $('#ck').onclick=ck;$('#in').onkeydown=e=>{if(e.key==='Enter')ck()};$('#nx').onclick=run.dict;$('#in').focus()},
+    order(){const s=shuffle(sents)[0],words=s[0].split(' ');let got=[];
+      X.innerHTML=`<p>${mix(s[1])}</p><div class="ltr" id="out" style="min-height:44px;border-bottom:1px solid var(--line)"></div><div class="ltr" id="bank"></div><p><button class="s" id="rs">عاود</button> <button class="s" id="nx">التالي</button></p><p id="r"></p>`;
+      const draw=()=>{$('#out').textContent=got.join(' ');$('#r').textContent=''};
+      const fill=()=>{got=[];draw();$('#bank').innerHTML='';shuffle(words).forEach(w=>{const b=document.createElement('button');b.className='chip';b.textContent=w;b.onclick=()=>{got.push(w);b.remove();draw();
+        if(got.length===words.length)$('#r').innerHTML=got.join(' ')===s[0]?'✅ صحيح '+spk(s[0]):'❌ الصحيح: '+en(s[0])};$('#bank').appendChild(b)})};
+      fill();$('#rs').onclick=fill;$('#nx').onclick=run.order}};
+  C.querySelector('.tabs').onclick=e=>{const x=e.target.dataset.x;if(!x)return;C.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===e.target));run[x]()};
+  C.querySelector('[data-x=pick]').click()}
+
+function test(C,l){
+  const qs=l.Q.map(q=>({q:q[0],a:q[1],o:shuffle(q.slice(1,4))}));
+  shuffle(l.V).slice(0,6).forEach(v=>qs.push({q:'شنو هي بالإنجليزية: "'+v[1]+'"؟',a:v[0],o:shuffle([v[0],...shuffle(l.V.filter(x=>x[0]!==v[0])).slice(0,2).map(x=>x[0])])}));
+  let n=0,ok=0;
+  C.innerHTML=(S.score[l.id]!=null?`<p class="mut">أحسن نقطة: ${S.score[l.id]}%</p>`:'')+qs.map((q,i)=>`<div class="card" data-q="${i}"><p>${i+1}. ${mix(q.q)}</p>${q.o.map((o,j)=>`<button class="opt" data-j="${j}">${mix(o)}</button>`).join('')}</div>`).join('')+'<div id="res"></div>';
+  C.querySelectorAll('[data-q]').forEach(card=>{const q=qs[+card.dataset.q];card.onclick=e=>{const b=e.target.closest('.opt');if(!b||card.dataset.done)return;card.dataset.done=1;
+    const good=q.o[+b.dataset.j]===q.a;b.classList.add(good?'ok':'no');if(good)ok++;else card.querySelectorAll('.opt')[q.o.indexOf(q.a)].classList.add('ok');
+    if(++n===qs.length){const p=Math.round(ok/n*100);S.score[l.id]=Math.max(p,S.score[l.id]||0);if(p>=80){S.done[l.id]=1;S.days[day()]=1}save();nav();
+      $('#res').innerHTML=`<div class="card"><h2>${p}%</h2><p>${p>=80?'مبروك! نجحتي فهاد الدرس ✅':'خاصك 80%. راجع الكلمات والقاعدة وعاود.'}</p></div>`}}})}
+
+let rec=null,chunks=[];
+function writing(C,l){
+  C.innerHTML=`<div class="card"><h2>الكتابة</h2><p>${mix(l.W.ask)}</p><textarea id="tx" spellcheck="true" lang="en"></textarea>
+  <p><button class="s" id="md">شوف النموذج</button> <button class="s" id="cp">📋 نسخ باش يصححو Claude</button></p><p id="mo" class="ltr" hidden>${esc(l.W.model)}</p>
+  <p class="mut">التطبيق ماكيصححش الكتابة بوحدو. ورك على "نسخ" ولصق النص فـ claude.ai باش تاخد التصحيح والشرح.</p></div>
+  <div class="card"><h2>الهضرة</h2><p class="mut">سمع الجملة، سجل راسك، وقارن.</p><table>${l.E.map(x=>`<tr><td>${spk(x[0])}</td><td class="ltr">${esc(x[0])}</td></tr>`).join('')}</table>
+  <p><button class="b" id="rc">🎙 سجل</button></p><audio id="au" controls hidden></audio><p id="er" class="mut"></p></div>`;
+  $('#tx').value=S.text[l.id]||'';$('#tx').oninput=e=>{S.text[l.id]=e.target.value;save()};
+  $('#md').onclick=()=>$('#mo').hidden=!$('#mo').hidden;
+  $('#cp').onclick=e=>{const t='I am a '+l.level+' English learner. Correct my text and explain each mistake in Moroccan Darija (Arabic script).\nTask: '+l.W.ask+'\nMy text:\n'+$('#tx').value;
+    (window.Android?Promise.resolve(Android.copy(t)):navigator.clipboard.writeText(t)).then(()=>e.target.textContent='✅ تنسخ',()=>{$('#tx').select();e.target.textContent='نسخ بـ Ctrl+C'})};
+  let on=false;
+  if(window.Android){$('#au').insertAdjacentHTML('afterend','<button class="s" id="pl" hidden>▶ سمع راسك</button>');$('#pl').onclick=()=>Android.play()}
+  $('#rc').onclick=async e=>{const b=e.target;
+    if(window.Android){if(on){on=false;b.textContent='🎙 سجل';$('#pl').hidden=!Android.recordStop()}else if(Android.recordStart()){on=true;b.textContent='⏹ حبس'}else $('#er').textContent='عطي الإذن للميكرو ومن بعد ورك على سجل مرة خرى.';return}if(rec&&rec.state==='recording'){rec.stop();return}
+    try{const st=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(st);chunks=[];rec.ondataavailable=ev=>chunks.push(ev.data);
+      rec.onstop=()=>{st.getTracks().forEach(t=>t.stop());const a=$('#au');if(a){a.src=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType}));a.hidden=false}b.textContent='🎙 سجل'};
+      rec.start();b.textContent='⏹ حبس'}catch(err){$('#er').textContent='ماقدرتش نخدم الميكرو. عطي الإذن للمتصفح.'}}}
+
+function review(){atHome=false;nav();const q=shuffle(due());let i=0;
+  const next=()=>{if(i>=q.length){M.innerHTML=`<div class="card"><h2>المراجعة</h2><p>${q.length?'ساليتي 👏':'ماكاين حتى كلمة للمراجعة دابا. زيد كلمات من صفحة الدرس.'}</p><p class="mut">عندك ${Object.keys(S.srs).length} كلمة فالمجموع.</p></div>`;return}
+    const k=q[i],c=k.indexOf(':'),v=L[+k.slice(0,c)]?.V.find(x=>x[0]===k.slice(c+1));if(!v){delete S.srs[k];i++;return next()}
+    M.innerHTML=`<div class="card"><p class="mut">${i+1} / ${q.length}</p><div class="big">${mix(v[1])}</div><p style="text-align:center" class="mut">قولها بالإنجليزية بصوت عالي</p><p style="text-align:center"><button class="b" id="sh">بين الجواب</button></p><div id="an" hidden><div class="big">${en(v[0])} ${spk(v[0])}</div><p style="text-align:center"><button class="b" id="y">✅ عرفتها</button> <button class="s" id="n">❌ نسيتها</button></p></div></div>`;
+    $('#sh').onclick=()=>{$('#an').hidden=false;say(v[0])};
+    const grade=good=>{const c=S.srs[k];c.box=good?Math.min(c.box+1,6):0;c.due=day(good?[0,1,3,7,14,30,60][c.box]:0);if(!good)q.push(k);save();i++;next()};
+    $('#y').onclick=()=>grade(true);$('#n').onclick=()=>grade(false)};
+  next()}
+
+function settings(){atHome=false;M.innerHTML=`<div class="card"><h2>الإعدادات</h2><p>سرعة الصوت: <input type="range" id="rt" min="0.5" max="1.2" step="0.05" value="${S.rate}"></p>
+  <p ${window.Android?'hidden':''}>الصوت: <select id="vc">${voices().map(v=>`<option ${v.name===S.voice?'selected':''}>${esc(v.name)}</option>`).join('')}</select></p><p>جرب الصوت: ${spk('Hello, welcome to your English course.')}</p>
+  <p><button class="s" id="dk">🌙 الوضع الليلي</button></p></div>
+  <div class="card"><h2>احفظ التقدم ديالك</h2><p class="mut">التقدم كيتسجل فالجهاز. دير نسخة كل سيمانة، حيت إلا مسحتي البيانات ولا التطبيق غادي يضيع.</p>
+  <p><button class="b" id="ex">⬇ نزل نسخة</button> — استرجاع: <input type="file" id="im" accept=".json"></p></div>`;
+  $('#rt').oninput=e=>{S.rate=+e.target.value;save()};$('#vc').onchange=e=>{S.voice=e.target.value;save()};
+  $('#dk').onclick=()=>{S.dark=!S.dark;document.body.classList.toggle('dark',S.dark);save()};
+  $('#ex').onclick=()=>{if(window.Android){Android.exportFile('english-progress-'+day()+'.json',JSON.stringify(S));return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='english-progress-'+day()+'.json';a.click()};
+  $('#im').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!d.srs||!d.done)throw 0;Object.assign(S,d);save();location.reload()}catch(x){alert('الملف ماشي صحيح')}}}
+
+$('#mb').onclick=e=>{e.stopPropagation();document.body.classList.toggle('menu')};
+M.addEventListener('click',()=>document.body.classList.remove('menu'));
+let atHome=true;
+function goBack(){if(document.body.classList.contains('menu')){document.body.classList.remove('menu');return true}if(!atHome){home();return true}return false}
+document.body.classList.toggle('dark',S.dark);
+nav();home();
+</script>
+</body>
+</html>

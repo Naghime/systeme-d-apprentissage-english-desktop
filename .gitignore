@@ -1,0 +1,10 @@
+# build output
+*.apk
+*.idsig
+English-Darija.html
+android/out/
+android/assets/
+# signing keys and secrets
+*.jks
+*.keystore
+.env

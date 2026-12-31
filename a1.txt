@@ -1,0 +1,379 @@
+@@ A1|Introducing Yourself|كيفاش تقدم راسك
+G: My name is... / I am from... / I live in... / I work as...
+G: الضمائر ديال الملكية: my (ديالي)، your (ديالك)، his (ديالو)، her (ديالها)، our (ديالنا)، their (ديالهم).
+G: الأسئلة: What is your name? Where are you from? Where do you live? What do you do?
+V: name|سمية|نِيمْ
+V: city|مدينة|سِيتِي
+V: country|بلاد|كَانْتْرِي
+V: job|خدمة|دْجُوبْ
+V: live|سكن|لِيڤْ
+V: work|خدم|وُورْكْ
+V: study|قرا|سْتَادِي
+V: speak|هضر|سْپِيكْ
+V: language|لغة|لَانْݣْوِيدْجْ
+V: married|مزوج|مَارِيدْ
+V: single|عازب|سِينْݣْلْ
+V: hobby|هواية|هُوبِي
+E: My name is Youssef and I am from Morocco.|سميتي يوسف وأنا من المغرب.
+E: I live in Casablanca.|أنا ساكن فكازا.
+E: I speak Arabic and French.|كنهضر العربية والفرنسية.
+E: Her name is Emma.|سميتها إيما.
+E: What do you do?|شنو كتدير (فالخدمة)؟
+D: Emma|Hello, what's your name?|سلام، شنو سميتك؟
+D: Youssef|My name is Youssef. Where are you from?|سميتي يوسف. منين نتي؟
+D: Emma|I'm from Canada. Do you live here?|أنا من كندا. واش ساكن هنا؟
+D: Youssef|Yes, I live in Rabat.|آه، ساكن فالرباط.
+D: Emma|What do you do?|شنو كتدير؟
+D: Youssef|I work in a shop and I study English.|خدام فحانوت وكنقرا الإنجليزية.
+Q: He is Ali. ___ car is red.|His|Her|Their
+Q: Where ___ you from?|are|is|do
+Q: I ___ in Fez.|live|lives|living
+Q: "شنو كتدير فالخدمة؟"|What do you do?|How are you?|Where do you live?
+W: قدم راسك فـ 5 جمل.|My name is Amine. I am 24. I am from Morocco. I live in Tanger. I speak Arabic.
+
+@@ A1|Family|العائلة
+G: have / has: I have, you have, we have, they have — ولكن he has, she has, it has.
+G: الملكية بـ 's: Ali's mother = أم علي.
+G: الجمع: زيد s (brother → brothers). شواذ: child → children، man → men، woman → women.
+V: mother|الأم|مَادَرْ
+V: father|الأب|فَادَرْ
+V: brother|الخو|بْرَادَرْ
+V: sister|الخت|سِيسْتَرْ
+V: parents|الوالدين|پِيرَنْتْسْ
+V: son|الولد|صَنْ
+V: daughter|البنت|دُوتَرْ
+V: grandfather|الجد|ݣْرَانْدْفَادَرْ
+V: grandmother|الجدة|ݣْرَانْدْمَادَرْ
+V: uncle|العم / الخال|أَنْكْلْ
+V: aunt|العمة / الخالة|أَنْتْ
+V: cousin|ولد العم / الخالة|كَازْنْ
+V: husband|الراجل|هَازْبَنْدْ
+V: wife|المرا|وَايْفْ
+E: I have two brothers and one sister.|عندي جوج خوت وأخت وحدة.
+E: My father has a small car.|الواليد عندو طوموبيل صغيرة.
+E: Sara's mother is a nurse.|أم سارة فرملية.
+E: Do you have children?|واش عندك ولاد؟
+D: Ben|Do you have a big family?|واش عندك عائلة كبيرة؟
+D: Amina|Yes. I have three brothers.|آه. عندي تلاتة الخوت.
+D: Ben|What does your father do?|شنو كيدير باك؟
+D: Amina|He is a farmer, and my mother works at home.|هو فلاح، والواليدة خدامة فالدار.
+D: Ben|Do you have a sister?|واش عندك أخت؟
+D: Amina|No, I don't.|لا.
+Q: She ___ two sons.|has|have|is
+Q: جمع child هو|children|childs|childrens
+Q: أخت أحمد|Ahmed's sister|Sister's Ahmed|Ahmed sister's
+Q: My mother's sister is my|aunt|uncle|cousin
+W: وصف العائلة ديالك فـ 5 جمل.|I have a small family. My father's name is Hassan. I have one sister. She is a student.
+
+@@ A1|Daily Routine|النهار ديالك (Present Simple)
+G: Present Simple للحوايج اللي كتدير ديما: I wake up at seven.
+G: مع he / she / it زيد s: She works. (go → goes, study → studies).
+G: ظروف التكرار: always (ديما)، usually (غالبا)، sometimes (مرات)، never (عمرني). كيجيو قبل الفعل.
+V: wake up|فاق|وِيكْ أَپْ
+V: get up|ناض|ݣِتْ أَپْ
+V: wash|غسل|وُوشْ
+V: breakfast|الفطور|بْرِكْفَسْتْ
+V: lunch|الغدا|لَانْتْشْ
+V: dinner|العشا|دِينَرْ
+V: go to work|مشا للخدمة|ݣُو تُو وُورْكْ
+V: come back|رجع|كَامْ بَاكْ
+V: sleep|نعس|سْلِيپْ
+V: always|ديما|أُولْوِيزْ
+V: usually|غالبا|يُوجْوَلِي
+V: sometimes|مرات|صَمْتَايْمْزْ
+V: never|عمر|نِڤَرْ
+E: I usually get up at seven.|غالبا كنوض مع السبعة.
+E: He goes to work by bus.|كيمشي للخدمة فالطوبيس.
+E: She never drinks coffee at night.|عمرها ما كتشرب القهوة فالليل.
+E: Do you study in the evening?|واش كتقرا فالعشية؟
+D: Max|What time do you wake up?|فوقاش كتفيق؟
+D: Rim|I wake up at six.|كنفيق مع الستة.
+D: Max|That's early! What do you do next?|بكري! وشنو كتدير من بعد؟
+D: Rim|I have breakfast and I go to work.|كنفطر وكنمشي للخدمة.
+D: Max|When do you come back?|فوقاش كترجع؟
+D: Rim|I usually come back at five.|غالبا كنرجع مع الخمسة.
+Q: He ___ TV every night.|watches|watch|watchs
+Q: I ___ coffee in the morning.|drink|drinks|drinking
+Q: الترتيب الصحيح|She always wakes up early.|She wakes always up early.|Always she wake up early.
+Q: ___ your brother work here?|Does|Do|Is
+W: كتب النهار ديالك من الصباح حتى لليل (6 جمل).|I wake up at seven. I have breakfast. I go to work. I usually have lunch at one. I study English at night. I sleep at eleven.
+
+@@ A1|Negatives and Questions|النفي والسؤال
+G: النفي: I don't like / He doesn't like. من بعد doesn't الفعل بلا s.
+G: السؤال: Do you...? / Does she...? الجواب القصير: Yes, I do. / No, she doesn't.
+G: كلمات السؤال: What (شنو) Where (فين) When (فوقاش) Who (شكون) Why (علاش) How (كيفاش). علاش؟ → Because... (حيت).
+V: what|شنو|وُوتْ
+V: where|فين|وِيرْ
+V: when|فوقاش|وِنْ
+V: who|شكون|هُو
+V: why|علاش|وَايْ
+V: how|كيفاش|هَاوْ
+V: because|حيت|بِيكُوزْ
+V: like|عجبو|لَايْكْ
+V: want|بغا|وُونْتْ
+V: need|محتاج|نِيدْ
+V: know|عرف|نُو
+V: understand|فهم|أَنْدَرْسْتَانْدْ
+E: I don't understand. Can you repeat?|مافهمتش. تقدر تعاود؟
+E: She doesn't like fish.|ماكيعجبهاش الحوت.
+E: Why do you learn English?|علاش كتعلم الإنجليزية؟
+E: Because I want a good job.|حيت بغيت خدمة مزيانة.
+D: John|Do you like Moroccan food?|واش كيعجبك الماكلة المغربية؟
+D: Fatima|Yes, I do. I love couscous.|آه. كنحماق على الكسكسو.
+D: John|When do you eat it?|فوقاش كتاكلوه؟
+D: Fatima|On Friday, because it is a tradition.|نهار الجمعة، حيت عادة.
+D: John|I don't know how to cook it.|ماكنعرفش نطيبو.
+Q: He doesn't ___ English.|speak|speaks|speaking
+Q: ___ do you live? In Agadir.|Where|When|Who
+Q: ___ you happy? Because it is Friday.|Why are|Where are|Who are
+Q: Does she work? No, she ___.|doesn't|don't|isn't
+W: كتب 3 أسئلة وجاوب عليهم.|Do you like tea? Yes, I do. Where do you work? I work in Marrakech.
+
+@@ A1|Food and Drinks|الماكلة والشراب
+G: Countable كيتعدو: an apple, two eggs. Uncountable ماكيتعدوش: water, bread, sugar.
+G: some فالجمل المثبتة (I have some milk)، any فالنفي والسؤال (Is there any bread?).
+G: How much? لـ uncountable و للثمن. How many? للحوايج اللي كتعد.
+V: bread|خبز|بْرِدْ
+V: milk|حليب|مِيلْكْ
+V: meat|لحم|مِيتْ
+V: chicken|دجاج|تْشِيكَنْ
+V: rice|روز|رَايْسْ
+V: vegetables|خضرة|ڤِجْتَبْلْزْ
+V: fruit|فاكية|فْرُوتْ
+V: sugar|سكر|شُݣَرْ
+V: salt|ملحة|صُولْتْ
+V: tea|أتاي|تِي
+V: coffee|قهوة|كُوفِي
+V: hungry|فيه الجوع|هَانْݣْرِي
+V: thirsty|عطشان|تِيرْسْتِي
+E: I would like a cup of tea, please.|بغيت كاس ديال أتاي، عافاك.
+E: There is some bread on the table.|كاين شوية ديال الخبز فالطابلة.
+E: Is there any milk?|واش كاين شي حليب؟
+E: How many eggs do you need?|شحال من بيضة محتاج؟
+D: Waiter|Are you ready to order?|واش مستعدين تطلبو؟
+D: Ali|Yes. I'd like chicken with rice.|آه. بغيت الدجاج بالروز.
+D: Waiter|Anything to drink?|شي حاجة للشراب؟
+D: Ali|Some water, please.|شوية ديال الما، عافاك.
+D: Waiter|Sure.|مرحبا.
+D: Ali|Can I have the bill?|عطيني الحساب؟
+Q: How ___ sugar?|much|many|some
+Q: There aren't ___ eggs.|any|some|much
+Q: فالريسطو، باش تطلب بأدب|I would like...|Give me...|I want now...
+Q: أشنو فيهم ماكيتعدش؟|water|apple|egg
+W: طلب ماكلة فريسطو (حوار قصير).|I would like a salad and some chicken, please. Can I have some water?
+
+@@ A1|Shopping and Prices|التقدية والأثمنة
+G: How much is this? / How much are these?
+G: this (هادا قريب)، that (هداك بعيد)، these (هادو)، those (هادوك).
+G: Can I...? باش تطلب الإذن: Can I try it on? (نقدر نقيسو؟).
+V: shop|حانوت|شُوپْ
+V: market|مارشي|مَارْكِتْ
+V: price|تمن|پْرَايْسْ
+V: money|فلوس|مَانِي
+V: cheap|رخيص|تْشِيپْ
+V: expensive|غالي|إِكْسْپِنْسِڤْ
+V: buy|شرا|بَايْ
+V: sell|باع|سِلْ
+V: pay|خلص|پِيْ
+V: size|قياس|سَايْزْ
+V: shirt|قميجة|شِيرْتْ
+V: shoes|سباط|شُوزْ
+V: trousers|سروال|تْرَاوْزَرْزْ
+E: How much are these shoes?|بشحال هاد السباط؟
+E: It's too expensive.|غالي بزاف.
+E: Do you have a smaller size?|واش عندك قياس صغر؟
+E: I'll take it.|غادي ناخدو.
+D: Seller|Can I help you?|نقدر نعاونك؟
+D: Mona|I'm looking for a blue shirt.|كنقلب على قميجة زرقا.
+D: Seller|What size?|شنو القياس؟
+D: Mona|Medium. How much is it?|متوسط. بشحال؟
+D: Seller|It's two hundred dirhams.|بميتين درهم.
+D: Mona|Can I pay by card?|نقدر نخلص بالكارطة؟
+Q: ___ shoes here are nice.|These|This|That
+Q: How much ___ this bag?|is|are|do
+Q: عكس cheap|expensive|small|new
+Q: Can I ___ it on?|try|trying|to try
+W: كتب حوار بينك وبين مول الحانوت.|How much is this shirt? It is one hundred dirhams. It's expensive. Can you make it cheaper?
+
+@@ A1|House and Prepositions|الدار وحروف الجر
+G: There is (كاين واحد) / There are (كاينين بزاف).
+G: in (وسط)، on (فوق)، under (تحت)، next to (حدا)، between (بين)، behind (مورا)، in front of (قدام).
+V: room|بيت|رُومْ
+V: kitchen|كوزينة|كِيتْشِنْ
+V: bathroom|الحمام|بَاتْرُومْ
+V: bedroom|بيت النعاس|بِدْرُومْ
+V: living room|الصالة|لِيڤِينْݣ رُومْ
+V: bed|ناموسية|بِدْ
+V: fridge|تلاجة|فْرِيدْجْ
+V: under|تحت|أَنْدَرْ
+V: next to|حدا|نِكْسْتْ تُو
+V: between|بين|بِيتْوِينْ
+V: behind|مورا|بِيهَايْنْدْ
+V: in front of|قدام|إِنْ فْرَانْتْ أُوڤْ
+E: There is a bed in my room.|كاينة ناموسية فالبيت ديالي.
+E: There are two chairs next to the table.|كاينين جوج كراسا حدا الطابلة.
+E: The cat is under the bed.|القط تحت الناموسية.
+E: Where is the bathroom?|فين الحمام؟
+D: Kate|Where are my keys?|فين السوارت ديالي؟
+D: Omar|Are they on the table?|واش فوق الطابلة؟
+D: Kate|No, they aren't.|لا.
+D: Omar|Look in your bag.|شوف فالصاك.
+D: Kate|Here they are, behind the phone!|ها هوما، مورا التيليفون!
+Q: There ___ three rooms.|are|is|be
+Q: "تحت"|under|on|behind
+Q: There ___ a fridge in the kitchen.|is|are|have
+Q: The shop is ___ the bank and the café.|between|under|in
+W: وصف البيت ديالك.|In my room there is a bed and a desk. The desk is next to the window.
+
+@@ A1|Can and Abilities|نقدر / كنعرف
+G: can + الفعل بلا to وبلا s: She can swim.
+G: النفي: can't. السؤال: Can you...?
+G: could للطلب المؤدب: Could you help me, please?
+V: can|يقدر|كَانْ
+V: swim|عام|سْوِيمْ
+V: drive|ساق|دْرَايْڤْ
+V: cook|طيب|كُوكْ
+V: read|قرا|رِيدْ
+V: write|كتب|رَايْتْ
+V: run|جرا|رَانْ
+V: play football|لعب الكرة|پْلِي فُوتْبُولْ
+V: sing|غنى|سِينْݣْ
+V: help|عاون|هِلْپْ
+V: listen|صنت|لِيسْنْ
+V: repeat|عاود|رِيپِيتْ
+E: I can read but I can't write well.|كنعرف نقرا ولكن ماكنعرفش نكتب مزيان.
+E: Can you drive?|واش كتعرف تسوق؟
+E: Could you speak slowly, please?|تقدر تهضر بشوية عافاك؟
+E: My sister can cook very well.|أختي كتعرف طيب مزيان بزاف.
+D: Boss|Can you speak English?|واش كتهضر الإنجليزية؟
+D: Hamza|A little. I can understand simple sentences.|شوية. كنفهم الجمل الساهلة.
+D: Boss|Can you use a computer?|واش كتعرف للبيسي؟
+D: Hamza|Yes, I can.|آه.
+D: Boss|Could you start on Monday?|تقدر تبدا نهار التنين؟
+D: Hamza|Of course.|طبعا.
+Q: He can ___ fast.|run|runs|to run
+Q: النفي ديال can|can't|don't can|cans not
+Q: أشنو هو الأكثر أدب؟|Could you help me?|Help me.|You help me.
+Q: She ___ swim.|can|cans|is can
+W: كتب 3 حوايج كتعرف ديرهم و 2 لا.|I can cook. I can drive. I can speak French. I can't swim. I can't sing.
+
+@@ A1|Now: Present Continuous|دابا (كنـ... دابا)
+G: am / is / are + الفعل + ing للحاجة اللي واقعة دابا: I am studying.
+G: الإملاء: write → writing، run → running، swim → swimming.
+G: قارن: I work every day (عادة) / I am working now (دابا).
+V: now|دابا|نَاوْ
+V: wait|تسنى|وِيتْ
+V: look|شاف|لُوكْ
+V: eat|كلا|إِيتْ
+V: drink|شرب|دْرِينْكْ
+V: walk|تمشى|وُوكْ
+V: talk|هضر|تُوكْ
+V: watch|تفرج|وُوتْشْ
+V: rain|الشتا|رِينْ
+V: weather|الجو|وِدَرْ
+V: hot|سخون|هُوتْ
+V: cold|بارد|كُولْدْ
+E: I am learning English now.|كنتعلم الإنجليزية دابا.
+E: It is raining today.|الشتا كتصب اليوم.
+E: What are you doing?|شنو كتدير دابا؟
+E: She is talking on the phone.|كتهضر فالتيليفون.
+D: Zak|Hi, what are you doing?|سلام، شنو كتدير؟
+D: Julie|I'm watching a film. And you?|كنتفرج ففيلم. ونتا؟
+D: Zak|I'm waiting for the bus.|كنتسنى الطوبيس.
+D: Julie|Is it raining there?|واش الشتا تما؟
+D: Zak|No, but it's very cold.|لا، ولكن البرد بزاف.
+Q: Look! He ___.|is running|runs|run
+Q: I ___ English every day.|study|am studying|studying
+Q: swim + ing =|swimming|swiming|swimeing
+Q: What ___ they doing?|are|is|do
+W: وصف شنو كيوقع حداك دابا.|I am sitting in my room. I am using my computer. My mother is cooking.
+
+@@ A1|Directions in the City|الاتجاهات
+G: الأمر: الفعل بوحدو: Turn left. / Don't stop here.
+G: Excuse me باش توقف شي واحد بأدب.
+V: street|زنقة|سْتْرِيتْ
+V: left|ليسر|لِفْتْ
+V: right|ليمن|رَايْتْ
+V: straight ahead|نيشان|سْتْرِيتْ أَهِدْ
+V: turn|دور|تِيرْنْ
+V: bank|بنكة|بَانْكْ
+V: pharmacy|فرمسيان|فَارْمَسِي
+V: hospital|سبيطار|هُوسْپِيتْلْ
+V: station|محطة|سْتِيشْنْ
+V: school|مدرسة|سْكُولْ
+V: near|قريب|نِيرْ
+V: far|بعيد|فَارْ
+E: Excuse me, where is the station?|سمح ليا، فين المحطة؟
+E: Go straight ahead and turn right.|سير نيشان ودور على ليمن.
+E: It is next to the bank.|هي حدا البنكة.
+E: Is it far from here?|واش بعيدة من هنا؟
+D: Tourist|Excuse me, is there a pharmacy near here?|سمح ليا، واش كاينة شي فرمسيان قريبة؟
+D: Said|Yes. Take the second street on the left.|آه. خود الزنقة التانية على ليسر.
+D: Tourist|Is it far?|واش بعيدة؟
+D: Said|No, five minutes on foot.|لا، خمس دقايق على رجليك.
+D: Tourist|Thank you very much.|شكرا بزاف.
+D: Said|You're welcome.|بلا جميل.
+Q: "على ليسر"|on the left|on the right|straight ahead
+Q: ___ right at the café.|Turn|Turning|Turns
+Q: باش توقف شي واحد|Excuse me|Goodbye|You're welcome
+Q: عكس near|far|left|big
+W: شرح الطريق من دارك لشي بلاصة.|Go out, turn left, go straight ahead. The market is next to the school.
+
+@@ A1|Past of To Be|كنت / كان
+G: was مع I, he, she, it. و were مع you, we, they.
+G: النفي: wasn't / weren't. السؤال: Were you...?
+G: There was / There were = كان / كانو.
+V: was|كان (مفرد)|وُوزْ
+V: were|كانو / كنتي|وِيرْ
+V: last night|البارح فالليل|لَاسْتْ نَايْتْ
+V: last week|السيمانة اللي فاتت|لَاسْتْ وِيكْ
+V: ago|هادي (مدة)|أَݣُو
+V: born|تزاد|بُورْنْ
+V: busy|مشغول|بِيزِي
+V: sick|مريض|سِيكْ
+V: late|معطل|لِيتْ
+V: early|بكري|إِيرْلِي
+V: holiday|عطلة|هُولِدِي
+V: beautiful|زوين|بْيُوتِفُلْ
+E: I was born in two thousand and two.|تزاديت ف 2002.
+E: Where were you last night?|فين كنتي البارح فالليل؟
+E: The holiday was beautiful.|العطلة كانت زوينة.
+E: We weren't late.|ماكناش معطلين.
+D: Leo|Where were you yesterday?|فين كنتي البارح؟
+D: Nada|I was at home. I was sick.|كنت فالدار. كنت مريضة.
+D: Leo|Are you better now?|واش حسن دابا؟
+D: Nada|Yes. Was the class good?|آه. واش الحصة كانت مزيانة؟
+D: Leo|It was great, but the exercises were difficult.|كانت واعرة، ولكن التمارين كانو صعاب.
+Q: They ___ busy.|were|was|are being
+Q: I ___ in Tetouan last week.|was|were|am
+Q: ___ she late?|Was|Were|Did
+Q: two days ___|ago|last|before now
+W: فين كنتي نهاية السيمانة اللي فاتت؟|Last weekend I was at home with my family. It was nice.
+
+@@ A1|Review: A1 Skills|مراجعة المستوى A1
+G: راجع: to be، present simple، present continuous، can، there is/are، was/were.
+G: هدف A1: تقدم راسك، تسول على معلومات بسيطة، تشري، تسول على الطريق.
+V: again|مرة خرى|أَݣِينْ
+V: slowly|بشوية|سْلُولِي
+V: meaning|المعنى|مِينِينْݣ
+V: spell|تهجى|سْپِلْ
+V: question|سؤال|كْوِسْتْشَنْ
+V: answer|جواب|أَنْسَرْ
+V: mistake|غلطة|مِسْتِيكْ
+V: practice|تمرن|پْرَاكْتِسْ
+V: exam|امتحان|إِݣْزَامْ
+V: ready|واجد|رِدِي
+E: How do you spell your name?|كيفاش كتكتب سميتك حرف بحرف؟
+E: What does this word mean?|شنو معنى هاد الكلمة؟
+E: Can you say that again, please?|تقدر تعاودها عافاك؟
+E: I practice every day.|كنتمرن كل نهار.
+D: Teacher|Are you ready for the test?|واش واجد للامتحان؟
+D: Ilyas|I think so. I practice every day.|كنظن. كنتمرن كل نهار.
+D: Teacher|Good. Mistakes are normal.|مزيان. الغلط عادي.
+D: Ilyas|Can I ask a question?|نقدر نسول؟
+Q: She ___ to school every day.|goes|is go|go
+Q: ___ there a bank near here?|Is|Are|Do
+Q: We ___ at the cinema yesterday.|were|was|are
+Q: Listen! The baby ___.|is crying|cries|cry
+Q: ___ your father drive?|Can|Does can|Is can
+W: قدم راسك وهضر على النهار ديالك (10 جمل).|My name is Aya. I am from Meknes. I am 24. I have two sisters. I work in the morning. I can cook. Now I am studying English. Yesterday I was busy. I like music. I want to travel.

@@ -1,0 +1,272 @@
+@@ A2|Past Simple: Regular Verbs|الماضي (الأفعال العادية)
+G: Past Simple لحاجة سالات فوقت معروف. الأفعال العادية: زيد ed (work → worked).
+G: الإملاء: live → lived، study → studied، stop → stopped.
+G: النطق ديال ed: /t/ (worked)، /d/ (played)، /id/ (wanted).
+G: النفي والسؤال بـ did والفعل كيرجع لأصلو: I didn't work. Did you work?
+V: arrive|وصل|أَرَايْڤْ
+V: start|بدا|سْتَارْتْ
+V: finish|سالا|فِينِشْ
+V: visit|زار|ڤِيزِتْ
+V: travel|سافر|تْرَاڤْلْ
+V: stay|بقى|سْتِيْ
+V: decide|قرر|دِيسَايْدْ
+V: enjoy|تمتع|إِنْدْجُويْ
+V: call|عيط|كُولْ
+V: rent|كرا|رِنْتْ
+E: We visited Chefchaouen last summer.|زرنا الشاون الصيف اللي فات.
+E: I didn't finish my homework.|ماساليتش التمرين.
+E: Did you enjoy the trip?|واش عجباتك السفرية؟
+E: They stayed with us for a week.|بقاو معانا سيمانة.
+R: Last August, Mehdi travelled to Essaouira with two friends. They rented a small flat near the port. Every morning they walked on the beach, and in the evening they listened to music in the old medina. Mehdi didn't want to come back, but his holiday finished after ten days.
+Q: فين مشى Mehdi؟|Essaouira|Chefchaouen|Agadir
+Q: شحال دامت العطلة؟|ten days|two days|a month
+Q: Did you ___ the film?|enjoy|enjoyed|enjoying
+Q: study فالماضي|studied|studyed|studed
+W: حكي على شي سفر درتيه (8 جمل).|Last year I visited Ifrane. I travelled by bus. I stayed two days. I enjoyed the snow.
+
+@@ A2|Irregular Verbs|الأفعال الشاذة
+G: هادو خاصهم يتحفظو: go-went، have-had، see-saw، get-got، make-made، take-took، come-came، buy-bought، eat-ate، say-said.
+G: الشاذ غير فالمثبت: I went. ولكن I didn't go.
+G: حفظ 5 أفعال فالنهار بجملة لكل واحد.
+V: went|مشى (go)|وِنْتْ
+V: saw|شاف (see)|صُو
+V: took|خدا (take)|تُوكْ
+V: came|جا (come)|كِيمْ
+V: bought|شرا (buy)|بُوتْ
+V: ate|كلا (eat)|إِيتْ
+V: gave|عطا (give)|ݣِيڤْ
+V: found|لقى (find)|فَاوْنْدْ
+V: told|ݣال ليه (tell)|تُولْدْ
+V: left|خرج / خلا (leave)|لِفْتْ
+V: thought|ظن (think)|تُوتْ
+V: brought|جاب (bring)|بْرُوتْ
+E: I went to the market and bought some fish.|مشيت للمارشي وشريت الحوت.
+E: She told me the truth.|ݣالت ليا الحقيقة.
+E: He didn't come to work.|ماجاش للخدمة.
+E: What did you see?|شنو شفتي؟
+R: Yesterday was a strange day. I got up late and left the house without breakfast. On the bus, I found a wallet. It had money and an ID card in it. I took it to the police station. In the evening, the owner came to my door and gave me a box of sweets.
+Q: شنو لقى فالطوبيس؟|a wallet|a phone|a key
+Q: الماضي ديال buy|bought|buyed|brought
+Q: I didn't ___ him.|see|saw|seen
+Q: الماضي ديال think|thought|thinked|though
+W: حكي على نهار غريب وقع ليك.|Yesterday I woke up late. I took a taxi and forgot my phone. The driver brought it back.
+
+@@ A2|Future: Going to and Will|المستقبل
+G: going to للنية والتخطيط: I am going to learn English.
+G: will للقرار فديك اللحظة، الوعد والتوقع: I'll help you.
+G: Present Continuous للمواعيد المأكدة: I'm meeting Ali tonight.
+V: plan|خطة|پْلَانْ
+V: next|الجاي|نِكْسْتْ
+V: soon|قريب|سُونْ
+V: promise|وعد|پْرُومِسْ
+V: probably|غالبا|پْرُوبَبْلِي
+V: hope|تمنى|هُوپْ
+V: dream|حلم|دْرِيمْ
+V: abroad|برا من البلاد|أَبْرُودْ
+V: save money|جمع الفلوس|سِيْڤْ مَانِي
+V: improve|حسن|إِمْپْرُوڤْ
+E: I'm going to save money this year.|غادي نجمع الفلوس هاد العام.
+E: I think it will rain tomorrow.|كنظن غادي تطيح الشتا غدا.
+E: I promise I won't be late.|كنوعدك مانتعطلش.
+E: We're meeting at eight.|متلاقيين مع التمنية.
+D: Ines|What are your plans for next year?|شنو ناوي العام الجاي؟
+D: Anas|I'm going to improve my English and find a better job.|غادي نحسن الإنجليزية ونلقى خدمة حسن.
+D: Ines|Do you want to work abroad?|واش بغيتي تخدم برا؟
+D: Anas|Maybe. I hope I will visit London one day.|يمكن. كنتمنى نزور لندن شي نهار.
+D: Ines|I'm sure you'll do it.|أنا متأكدة غادي ديرها.
+Q: The phone is ringing. I ___ answer it.|'ll|'m going|am
+Q: Look at those clouds! It ___ rain.|is going to|will to|goes to
+Q: will not =|won't|willn't|wouldn't
+Q: She is going to ___ a doctor.|be|is|being
+W: كتب 6 جمل على المشاريع ديالك.|I am going to study one hour every day. I will watch films in English.
+
+@@ A2|Comparatives and Superlatives|المقارنة
+G: الصفة القصيرة: taller than / the tallest. الطويلة: more expensive than / the most expensive.
+G: شواذ: good → better → the best. bad → worse → the worst.
+G: as ... as = بحال: He is as tall as me.
+V: tall|طويل|تُولْ
+V: short|قصير|شُورْتْ
+V: big|كبير|بِيݣْ
+V: fast|زربان|فَاسْتْ
+V: slow|تقيل|سْلُو
+V: better|حسن|بِتَرْ
+V: worse|خيب / كتر سوء|وُورْسْ
+V: easy|ساهل|إِيزِي
+V: difficult|صعيب|دِيفِكْلْتْ
+V: crowded|عامر|كْرَاوْدِدْ
+V: quiet|هادي|كْوَايَتْ
+E: Casablanca is bigger than Rabat.|كازا كبر من الرباط.
+E: English is easier than German.|الإنجليزية ساهل من الألمانية.
+E: This is the best tagine in town.|هادا أحسن طاجين فالمدينة.
+E: The train is more comfortable than the bus.|التران مريح كتر من الكار.
+D: Meryem|Do you prefer the city or the village?|واش كتفضل المدينة ولا الدوار؟
+D: Simo|The village. It's quieter and cheaper.|الدوار. هادي كتر ورخيص.
+D: Meryem|But the city is more interesting.|ولكن المدينة فيها كتر ما يتدار.
+D: Simo|Yes, but it's the most crowded place I know.|آه، ولكن أعمر بلاصة كنعرف.
+Q: good → ___|better|gooder|more good
+Q: This is the ___ film of the year.|most interesting|more interesting|interestingest
+Q: He is taller ___ me.|than|that|then
+Q: big → ___|bigger|biger|more big
+W: قارن بين جوج مدن.|Marrakech is hotter than Tanger. Tanger is closer to Spain.
+
+@@ A2|Health and the Body|الصحة والجسم
+G: I have a headache / a cold / a fever. My back hurts.
+G: should = خاصك (نصيحة): You should rest. و shouldn't = ماخاصكش.
+V: head|راس|هِدْ
+V: stomach|كرش|سْتَامَكْ
+V: back|ظهر|بَاكْ
+V: tooth|سنة|تُوتْ
+V: throat|حلق|تْرُوتْ
+V: headache|حريق الراس|هِدِيكْ
+V: fever|سخانة|فِيڤَرْ
+V: cough|كحبة|كُوفْ
+V: medicine|دوا|مِدْسِنْ
+V: appointment|موعد|أَپُويْنْتْمَنْتْ
+V: rest|رتاح|رِسْتْ
+V: healthy|صحي|هِلْتِي
+E: I have a sore throat.|حلقي كيضرني.
+E: You should see a doctor.|خاصك تشوف الطبيب.
+E: How long have you had this pain?|شحال هادي وهاد الحريق عندك؟
+E: Take this medicine twice a day.|شرب هاد الدوا جوج مرات فالنهار.
+D: Doctor|What's the matter?|مالك؟
+D: Hajar|I have a headache and a cough.|عندي حريق الراس والكحبة.
+D: Doctor|Do you have a fever?|واش عندك السخانة؟
+D: Hajar|Yes, since last night.|آه، من البارح.
+D: Doctor|You should rest and drink a lot of water.|خاصك ترتاح وتشرب الما بزاف.
+D: Hajar|Should I take anything?|واش ناخد شي حاجة؟
+Q: You ___ smoke.|shouldn't|don't should|should to not
+Q: "السخانة"|fever|cough|cold
+Q: My head ___.|hurts|hurt|is hurt me
+Q: twice =|جوج مرات|تلاتة|مرة
+W: عطي 5 نصائح للصحة.|You should sleep eight hours. You should walk every day. You shouldn't eat too much sugar.
+
+@@ A2|Present Perfect|عمرك / باقي / ديجا
+G: have/has + past participle: تجربة فالحياة ولا حاجة عندها علاقة بالحاضر.
+G: Have you ever been to Spain? = واش عمرك مشيتي لإسبانيا؟
+G: ever (عمرك)، never (عمرني)، already (ديجا)، yet (باقي)، just (عاد).
+G: إلا ذكرتي وقت سالا (yesterday, in 2020) استعمل Past Simple.
+V: been|مشا ورجع / كان|بِينْ
+V: done|دار|دَانْ
+V: seen|شاف|سِينْ
+V: eaten|كلا|إِيتْنْ
+V: written|كتب|رِيتْنْ
+V: ever|عمرك|إِڤَرْ
+V: already|ديجا|أُولْرِدِي
+V: yet|مازال|يِتْ
+V: just|عاد|دْجَاسْتْ
+V: experience|تجربة|إِكْسْپِيرْيَنْسْ
+E: I have never seen snow.|عمرني شفت التلج.
+E: Have you ever eaten sushi?|واش عمرك كليتي السوشي؟
+E: She has just arrived.|عاد وصلات.
+E: I haven't finished yet.|باقي ماساليتش.
+D: Recruiter|Have you ever worked in a hotel?|واش عمرك خدمتي فأوطيل؟
+D: Bilal|Yes, I have. I worked in Agadir in 2024.|آه. خدمت فأكادير ف 2024.
+D: Recruiter|Have you learned any English there?|واش تعلمتي الإنجليزية تما؟
+D: Bilal|I've learned a lot of useful phrases.|تعلمت بزاف ديال الجمل النافعة.
+D: Recruiter|Great. Have you sent your CV yet?|مزيان. واش صيفطتي السيڤي؟
+D: Bilal|I've already sent it.|ديجا صيفطتو.
+Q: I ___ him yesterday.|saw|have seen|have saw
+Q: Have you ___ been to France?|ever|yet|already not
+Q: She has ___ the email.|written|wrote|write
+Q: He hasn't arrived ___.|yet|already|just
+W: كتب 5 حوايج درتيهم ولا عمرك درتيهم.|I have visited Fez. I have never been on a plane. I have already learned 300 words.
+
+@@ A2|Obligation: Must and Have to|ضروري
+G: have to = ضروري (من برا: قانون، خدمة). must = ضروري (رأيك ولا قانون مكتوب).
+G: don't have to = ماشي ضروري. mustn't = ممنوع. رد البال للفرق!
+V: must|لازم|مَاسْتْ
+V: rule|قانون|رُولْ
+V: allowed|مسموح|أَلَاوْدْ
+V: forbidden|ممنوع|فَرْبِدْنْ
+V: uniform|لباس الخدمة|يُونِفُورْمْ
+V: manager|المسؤول|مَانِدْجَرْ
+V: meeting|اجتماع|مِيتِينْݣ
+V: deadline|آخر أجل|دِدْلَايْنْ
+V: salary|صالير|سَالَرِي
+V: break|استراحة|بْرِيكْ
+E: I have to get up early tomorrow.|خاصني نفيق بكري غدا.
+E: You mustn't smoke here.|ممنوع تكمي هنا.
+E: You don't have to pay.|ماشي ضروري تخلص.
+E: We must respect the rules.|لازم نحترمو القوانين.
+R: Welcome to our company. You have to arrive before nine o'clock. You don't have to wear a uniform, but you must wear your badge. You mustn't use your phone in meetings. You can take a one-hour break for lunch. Salaries are paid at the end of the month.
+Q: واش اللباس الموحد ضروري؟|No|Yes|Only Friday
+Q: ممنوع =|mustn't|don't have to|needn't
+Q: She ___ to work on Saturday.|has|have|must
+Q: ماشي ضروري =|don't have to|mustn't|can't
+W: كتب قوانين دارك ولا خدمتك.|At work I have to be on time. I mustn't shout. I don't have to wear a tie.
+
+@@ A2|Phone Calls and Emails|التيليفون والإيميل
+G: فالتيليفون: This is Karim. Can I speak to...? Hold on, please.
+G: فالإيميل الرسمي: Dear Mr. / Ms. ... ثم السبب، ثم Kind regards.
+V: hold on|تسنى شوية|هُولْدْ أُونْ
+V: message|ميساج|مِسِدْجْ
+V: call back|عاود عيط|كُولْ بَاكْ
+V: available|متوفر|أَڤِيلَبْلْ
+V: send|صيفط|سِنْدْ
+V: receive|توصل|رِسِيڤْ
+V: attach|رفق|أَتَاتْشْ
+V: reply|جاوب|رِپْلَايْ
+V: dear|عزيزي|دِيرْ
+V: regards|تحياتي|رِݣَارْدْزْ
+E: Can I speak to the manager, please?|نقدر نهضر مع المسؤول عافاك؟
+E: I'll call you back in ten minutes.|غادي نعاود نعيط ليك من بعد 10 دقايق.
+E: Please find my CV attached.|كتلقاو السيڤي ديالي مرفوق.
+E: I look forward to your reply.|كنتسنى الجواب ديالكم.
+D: Receptionist|Good morning, Atlas Company.|صباح الخير، شركة أطلس.
+D: Karim|Hello, this is Karim. Can I speak to Ms. Brown?|سلام، أنا كريم. نقدر نهضر مع السيدة براون؟
+D: Receptionist|She isn't available. Can I take a message?|ماشي متوفرة. نقيد شي ميساج؟
+D: Karim|Yes, please ask her to call me back.|آه، عافاك ݣوليها تعيط ليا.
+Q: فآخر إيميل رسمي|Kind regards|Bye bye|See ya
+Q: "تسنى شوية" فالتيليفون|Hold on|Hold off|Call back
+Q: I look forward to ___ from you.|hearing|hear|heard
+Q: Please find the file ___.|attached|attach|attaching
+W: كتب إيميل تطلب فيه معلومات على خدمة.|Dear Sir or Madam, I am writing to ask about the job. Please find my CV attached. Kind regards, Karim
+
+@@ A2|Past Continuous|كنت كندير...
+G: was/were + ing: حاجة كانت واقعة فوقت فالماضي.
+G: مع when: I was sleeping when you called. (الطويلة continuous، القصيرة simple).
+G: while = فاش / فالوقت اللي.
+V: while|فالوقت اللي|وَايْلْ
+V: suddenly|فالبلاصة|صَادْنْلِي
+V: happen|وقع|هَاپْنْ
+V: accident|كسيدة|أَكْسِدَنْتْ
+V: fall|طاح|فُولْ
+V: break|هرس|بْرِيكْ
+V: shout|غوت|شَاوْتْ
+V: cross|قطع (الطريق)|كْرُوسْ
+V: police|البوليس|پُولِيسْ
+V: lucky|مزهر|لَاكِي
+E: I was studying when the light went out.|كنت كنقرا ملي طفا الضو.
+E: What were you doing at nine?|شنو كنتي كدير مع التسعود؟
+E: While she was cooking, he was cleaning.|فاش كانت كطيب، هو كان كينقي.
+E: Suddenly, the phone rang.|فالبلاصة صونا التيليفون.
+R: It was raining and I was walking home. I was crossing the street when a motorbike came very fast. I jumped back and fell. My phone broke, but I was lucky: I wasn't hurt. A woman who was waiting for the bus helped me to stand up.
+Q: شنو تهرس؟|the phone|the arm|the motorbike
+Q: I ___ when you knocked.|was sleeping|slept|am sleeping
+Q: While they ___ TV, someone rang.|were watching|watched to|was watching
+Q: الماضي ديال fall|fell|falled|fallen
+W: حكي على شي حادثة صغيرة شفتيها.|I was waiting at the station when a man fell. People were helping him.
+
+@@ A2|Review: A2 Skills|مراجعة المستوى A2
+G: راجع: past simple/continuous، present perfect، going to/will، المقارنة، should/must/have to.
+G: هدف A2: تحكي على الماضي والمشاريع ديالك، وتفاهم فمواقف يومية.
+V: however|ولكن / مع ذلك|هَاوْإِڤَرْ
+V: although|واخا|أُولْدُو
+V: so|إذن|سُو
+V: then|من بعد|دِنْ
+V: finally|فاللخر|فَايْنَلِي
+V: first|اللول|فِيرْسْتْ
+V: until|حتى|أَنْتِلْ
+V: during|خلال|دْيُورِينْݣ
+V: instead|فبلاصة|إِنْسْتِدْ
+V: actually|فالحقيقة|أَكْتْشُوَلِي
+E: First I worked, then I studied.|فاللول خدمت، من بعد قريت.
+E: Although I was tired, I finished the lesson.|واخا كنت عيان، ساليت الدرس.
+E: I stayed until midnight.|بقيت حتى لنص الليل.
+E: Actually, I prefer tea.|فالحقيقة، كنفضل أتاي.
+R: Two years ago, Soukaina couldn't say more than hello in English. Then she started studying one hour every day. At first it was difficult, so she almost stopped. However, she continued. She has read ten short books and she has made friends online. Next year she is going to apply for a job at an international hotel.
+Q: فوقاش بدات Soukaina؟|two years ago|last week|next year
+Q: شحال كتقرا فالنهار؟|one hour|ten hours|two hours
+Q: ___ it was raining, we went out.|Although|Because|So
+Q: I have lived here ___ 2020.|since|for|from
+W: حكي كيفاش بديتي الإنجليزية وفين بغيتي توصل (10 جمل).|I started learning English this year. At first it was difficult. However, I practise every day. I am going to watch films without subtitles.
